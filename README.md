@@ -243,31 +243,34 @@ Practice/
 │
 ├── AiCloud/
 │   └── pj_cloud/
-│       └── RAGstudy
+│       └── RAGstudy/
 │
 ├── AiPublish/
-│   └── pj_publish
+│   └── pj_publish/
 │
 ├── FastAPI/
-│   ├── basics
+│   ├── basics/
 │   └── ReactFast/
-│       ├── backend
-│       └── frontend
+│       ├── backend/
+│       └── frontend/
 │
 ├── LLM_AI/
-│   ├── ch01-04
-│   ├── ch07
-│   └── output
+│   ├── ch01-04/
+│   ├── ch07/
+│   └── output/
 │
 ├── Projects/
-│   ├── moa_trip
-│   └── seoul_apt_price
+│   ├── moa_trip/
+│   └── seoul_apt_price/
 │
 ├── Python_Advanced/
 │
-└── React/
-    ├── base
-    └── js/
+├── React/
+│   ├── base/
+│   └── js/
+│
+└── robot/
+    └── soo_llm/
 ```
 
 ### Directory Guide
